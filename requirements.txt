@@ -1,0 +1,1 @@
+# 本项目只用Python自带tkinter，无第三方依赖
